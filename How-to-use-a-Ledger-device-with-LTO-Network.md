@@ -45,6 +45,7 @@ The Web Wallet offers some useful functionalities like network switch, to carry 
 
 
 This is how it should look like when a Ledger device with the LTO Network app is installed and loaded:
+![](https://telegra.ph/file/cb9633eafecc3debaf478.png)
 
 Feel free to experiment changing your address ID or switch the network, everything will be updated instantly.
 
@@ -58,7 +59,7 @@ Here is an example of how to do a Start Lease transaction using the web wallet:
 ## Send a Start Lease transaction through Ledger device using Web Wallet
 
 Fill in all form fields: transaction type, amount, recipient and fee. Once you have finished, click on Sign transaction.
-
+![](https://telegra.ph/file/645d0b26298d0885846dc.png)
 
 The Web Wallet will try to sign this data with your Ledger device.
 
@@ -69,10 +70,11 @@ Always double check that the data shown on the Ledger device coincide with the d
 
 
 Once you have validated the data, press the accept transaction button. You will see on the Web Wallet that the transaction was signed and this notification will pop up:
+![](https://telegra.ph/file/c038146fe9d261149d392.png)
 
 
 It means that we have the transaction ready to be broadcasted over the LTO Network blockchain. Press the Broadcast transaction button and it will be included on a block in a few seconds.
-
+![](https://telegra.ph/file/f5ba2fe39e2ab39114dfc.png)
 
 Finally, a notification will appear with a link to track this transaction with the official LTO Network blockchain explorer.
 
@@ -93,7 +95,7 @@ These executables can be downloaded here, make sure you download the correct bin
 
 
 Once you have the executable downloaded, double click it and a command line will appear. Don't be afraid of the console, you won't need to write any command! This is a  fairly easy way to use the wallet, you just need to enter the numbers and transaction fields.
-
+![](https://telegra.ph/file/bac41e0d84097b1172e3b.png)
 
 There are six possible options to choose which are self explanatory.
 
@@ -104,6 +106,7 @@ Let's see an example of how to send LTO with this Cli Wallet:
 ## Send LTO through Ledger device using Cli Wallet
 
 You should have your Ledger device with the LTO Network app selected and the Cli wallet opened:
+![](https://telegra.ph/file/1d750bc58ca1b451db474.png)
 
 We first need to get our public key and wallet from the Ledger device, so put a 1 in the console and press enter.
 
@@ -111,6 +114,7 @@ A message asking for a bip-32 path will show up, just click enter. We are going 
 
 
 Then, our public key and address will appear on the screen:
+![](https://telegra.ph/file/86209653c45699ba5d5ed.png)
 
 Now that we have this data, we can proceed to send a transaction. In this tutorial I will do a transfer, so input a 2 and press enter.
 
@@ -136,8 +140,10 @@ Always double check that the data shown by your Ledger device coincide with the 
 
 
 Once you have validated the data, press the accept transaction button. You will see on the Cli Wallet that the transaction was signed:
+![](https://telegra.ph/file/4e06c47518a66c43f8a57.png)
 
 Finally, we need to broadcast this transaction. In order to do that, copy everything between brackets (included) and paste it here: https://nodes.lto.network/api-docs/index.html#!/transactions/broadcast
+![](https://telegra.ph/file/2156ffeeb1cbce2b52e51.png)
 
 
 Press "Try it out!" and there should not be errors in the Response Body
