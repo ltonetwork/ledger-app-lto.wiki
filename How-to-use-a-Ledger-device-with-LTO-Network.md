@@ -7,14 +7,17 @@ A Ledger device is a hardware wallet. Hardware wallets are considered very secur
 
 Please note that this tutorial applies only for **LTO mainnet tokens**. Do not try to send or receive tokens directly from Ethereum or Binance chains as your funds may be lost forever!
 
+<br>
+
 ## Before you begin
 
 * You have initialized your Ledger device
 * The latest firmware has been installed
 * Ledger Live is ready to use
 
+<br>
 
-## Install the LTO Network app on Ledger Nano
+## Install the LTO Network app on your Ledger Nano
 
 1. Open the Manager in Ledger Live.
 1. Connect and unlock your Ledger Nano.
@@ -28,8 +31,9 @@ Please note that this tutorial applies only for **LTO mainnet tokens**. Do not t
 
 There are currently two ways to interact with the LTO Network blockchain using a Ledger hardware wallet: an installable **CLI Wallet** and a **Web Wallet**.
 
+<br>
 
-## Use a Ledger device with Web Wallet
+## Use a Ledger device with the Web Wallet
 
 
 Click here to access the Web Wallet: https://lto.stakely.io/
@@ -60,6 +64,7 @@ Regarding the address selector: inside a Ledger device, there are thousands of p
 
 Here is an example of how to do a Start Lease transaction using the web wallet:
 
+<br>
 
 ## Perform a Start Lease transaction through a Ledger device using the Web Wallet
 
@@ -94,9 +99,9 @@ In case there is some error with the transaction data -as unavailable funds- an 
 
 _The Web Wallet was built to be a full client-side Ledger Hardware Wallet interface. There is no data interchange between the Ledger Device or Web Wallet to any external server in the signature process._
 
+<br>
 
-
-## Use Ledger device with CLI Wallet
+## Use a Ledger device with the CLI Wallet
 
 
 It was the first interface for this Ledger hardware wallet app. It consists of an **executable** that autodetects your device showing a list of possible tasks.
@@ -114,8 +119,9 @@ There are six possible options to choose which are self-explanatory.
 
 Let's see an example of how to **send LTO** with this CLI Wallet:
 
+<br>
 
-## Send LTO through Ledger device using CLI Wallet
+## Send LTO through a Ledger device using the CLI Wallet
 
 You should have your Ledger device with the LTO Network app selected and the Cli wallet opened:
 
@@ -168,7 +174,7 @@ Press **Try it out!** and there should not be errors in the Response Body
 
 If you want to track your transaction, paste the **id** value from the **Response Body** on the explorer: https://explorer.lto.network
 
-
+<br>
 
 ## Further Security Notes and Further Developments
 
@@ -180,6 +186,7 @@ Some features: data transactions, mass transfers, and other new transactions -ev
 
 Ledger devices use the Bip-32 deterministic wallet generation, so even if all Cli and Web LTO wallet interfaces disappear, you will be able to recover any wallet by using your Ledger device seed.
 
+<br>
 
 ## Final Notes
 
@@ -189,6 +196,7 @@ Ledger hardware wallet support for LTO Network was an unofficial development by 
 * Web Wallet (recommended): https://github.com/iicc1/lto-network-ledger-wallet-ui
 * Web Wallet (deprecated): https://github.com/iicc1/lto-ledger-vue
 
+<br>
 
 ## Support
 
