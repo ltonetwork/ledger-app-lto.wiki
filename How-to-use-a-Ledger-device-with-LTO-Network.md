@@ -32,9 +32,9 @@ There are currently two ways to interact with the LTO Network blockchain using a
 ## Use a Ledger device with Web Wallet
 
 
-Click here to access to the Web Wallet: https://lto.stakely.io/
+Click here to access the Web Wallet: https://lto.stakely.io/
 
-_Please be sure to double-check that you are accessing to the correct website._
+_Please be sure to double-check that you are accessing the correct website._
 
 
 1. Connect and unlock your Ledger device.
@@ -61,7 +61,7 @@ Regarding the address selector: inside a Ledger device, there are thousands of p
 Here is an example of how to do a Start Lease transaction using the web wallet:
 
 
-## Send a Start Lease transaction through Ledger device using Web Wallet
+## Perform a Start Lease transaction through a Ledger device using the Web Wallet
 
 
 Fill in all form fields: transaction type, amount, recipient, and fee. Once you have finished, click on **Sign transaction**.
@@ -69,7 +69,7 @@ Fill in all form fields: transaction type, amount, recipient, and fee. Once you 
 ![](https://i.imgur.com/QAi7vYL.png)
 
 
-The Web Wallet will try to sign this data with your Ledger device.
+The Web Wallet will send this data to your Ledger device.
 
 
 The hardware wallet will display on the screen the transaction data: transaction type, fee, amount, recipient, and transaction ID.
@@ -190,4 +190,9 @@ Ledger hardware wallet support for LTO Network was an unofficial development by 
 * Web Wallet (deprecated): https://github.com/iicc1/lto-ledger-vue
 
 
-If you encounter any issue with your Ledger device, Web wallet, or CLI wallet, please join the LTO Network Tech Chat, ask me by private in Telegram, or open an issue on Github.
+## Support
+
+If you encounter any issue with your Ledger device, Web wallet, or CLI wallet, please join the LTO Network Tech Chat, or open an issue on Github.
+- LTO Network tech Telegram chat: https://t.me/ltotech
+- Ledger application GitHub issues: https://github.com/iicc1/ledger-app-lto/issues
+- Ledger web interface GitHub issues: https://github.com/iicc1/lto-network-ledger-wallet-ui/issues
